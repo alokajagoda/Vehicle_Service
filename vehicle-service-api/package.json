@@ -1,0 +1,8 @@
+{
+  "name": "vehicle-service-api",
+  "version": "1.0.0",
+  "description": "Vehicle Service Management System - REST API (SEN4303 Assignment 3)",
+  "main": "src/server.js",
+  "scripts": { "start": "node src/server.js" },
+  "dependencies": { "dotenv": "^16.4.5", "express": "^4.19.2", "mysql2": "^3.11.0" }
+}
